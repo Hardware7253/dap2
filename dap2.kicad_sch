@@ -634,6 +634,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:Jumper_2_Small_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Small_Bridged"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, small symbol, bridged"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Small_Bridged_0_0"
+				(circle
+					(center -1.016 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.016 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Small_Bridged_0_1"
+				(arc
+					(start -0.762 0.254)
+					(mid 0 0.5696)
+					(end 0.762 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Small_Bridged_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:AP2112K-3.3"
 			(pin_names
 				(offset 0.254)
@@ -7011,7 +7177,7 @@
 	)
 	(text "Vo = 3.3V\nInductor peak current ~1A\nInput and output voltage ripple <1%\nOutput caps need around to support ~1A RMS current draw"
 		(exclude_from_sim no)
-		(at 151.892 36.322 0)
+		(at 192.532 41.656 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7076,7 +7242,7 @@
 	)
 	(text "Vo = 1.34V\nInductor peak current ~1.57A\nInput voltage ripple <2%\nOutput voltage ripple <1%\nOutput caps need around to support ~1.5A RMS current draw"
 		(exclude_from_sim no)
-		(at 151.892 111.252 0)
+		(at 192.278 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7435,6 +7601,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 119.38) (xy 184.15 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "117c7fad-739b-4665-bf82-0862f3f4d1f6")
+	)
+	(wire
+		(pts
 			(xy 106.68 204.47) (xy 106.68 207.01)
 		)
 		(stroke
@@ -7532,6 +7708,16 @@
 			(type default)
 		)
 		(uuid "1d8bd28c-942c-42cf-8bdb-85733a46301a")
+	)
+	(wire
+		(pts
+			(xy 184.15 44.45) (xy 184.15 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e33c31a-5e40-42cc-a095-567b2d00b820")
 	)
 	(wire
 		(pts
@@ -7725,6 +7911,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 127) (xy 184.15 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b546d86-4e2b-4666-84f8-c1919e4c852c")
+	)
+	(wire
+		(pts
 			(xy 250.19 139.7) (xy 250.19 142.24)
 		)
 		(stroke
@@ -7752,16 +7948,6 @@
 			(type default)
 		)
 		(uuid "3d362f7f-04f8-49b5-8f90-27b5d615cc53")
-	)
-	(wire
-		(pts
-			(xy 322.58 45.72) (xy 322.58 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ddf29b6-dd7a-4c05-b89c-81eeaa7eb5f9")
 	)
 	(wire
 		(pts
@@ -8195,16 +8381,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 127) (xy 184.15 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "813def22-cd9f-4e32-a702-a309fb6cc2b3")
-	)
-	(wire
-		(pts
 			(xy 289.56 38.1) (xy 289.56 40.64)
 		)
 		(stroke
@@ -8562,6 +8738,16 @@
 			(type default)
 		)
 		(uuid "b1a53942-57f0-406c-a1c9-9c01e82ffcae")
+	)
+	(wire
+		(pts
+			(xy 322.58 45.72) (xy 322.58 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1bbc89e-b872-4bb0-b7bf-cc3f2081da84")
 	)
 	(wire
 		(pts
@@ -9155,6 +9341,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 38.1) (xy 322.58 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd5ae726-c2c8-436f-8777-9db6171d8a25")
+	)
+	(wire
+		(pts
 			(xy 175.26 257.81) (xy 175.26 260.35)
 		)
 		(stroke
@@ -9245,6 +9441,16 @@
 		)
 		(uuid "2f6811a3-7575-41bf-a357-b627758c6a43")
 	)
+	(label "BUCK_3V3"
+		(at 185.42 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5222f872-95b5-4c50-9947-42aa7c10cc9d")
+	)
 	(label "VDD_SNVS_CAP"
 		(at 213.36 222.25 180)
 		(effects
@@ -9295,6 +9501,16 @@
 			(justify right bottom)
 		)
 		(uuid "87ca98f1-cd7f-4c57-8c2c-63ab10c88ade")
+	)
+	(label "BUCK_1V35"
+		(at 186.69 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "896dd126-e862-462d-869f-b8cac7e80140")
 	)
 	(label "VDD_USB_CAP"
 		(at 243.84 247.65 180)
@@ -10454,7 +10670,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15839"
+		(property "LCSC#" "C52923"
 			(at 279.4 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10475,6 +10691,108 @@
 			(project "dap2"
 				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Small_Bridged")
+		(at 184.15 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18526dfd-52b5-4f5f-ad8a-4579e426b126")
+		(property "Reference" "JP5"
+			(at 181.356 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Small_Bridged"
+			(at 181.61 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 184.15 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, small symbol, bridged"
+			(at 184.15 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 184.15 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 184.15 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2a88f46d-8d0f-40c2-9079-8ce9dff744ef")
+		)
+		(pin "1"
+			(uuid "0c53e2de-4f05-4c95-b3d8-e2d4f6fac042")
+		)
+		(instances
+			(project "dap2"
+				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
+					(reference "JP5")
 					(unit 1)
 				)
 			)
@@ -11112,7 +11430,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15839"
+		(property "LCSC#" "C52923"
 			(at 322.58 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11990,7 +12308,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C5142574"
+		(property "LCSC#" "C54824947"
 			(at 289.56 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12316,83 +12634,6 @@
 			(project "dap2"
 				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
 					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V35")
-		(at 322.58 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fd9b704-7b51-401c-87a2-54c03cb86f9a")
-		(property "Reference" "#PWR03"
-			(at 322.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3A"
-			(at 322.58 42.164 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 322.58 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 322.58 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V35\""
-			(at 322.58 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f4eff962-12dd-40ea-92f7-68a70b978966")
-		)
-		(instances
-			(project "dap2"
-				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -13938,6 +14179,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V35")
+		(at 322.58 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64db4645-4d86-48c8-b87e-d631d1bf6961")
+		(property "Reference" "#PWR03"
+			(at 322.58 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3A"
+			(at 322.58 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V35\""
+			(at 322.58 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82b6c9f2-4570-4a17-9528-0528024fba59")
+		)
+		(instances
+			(project "dap2"
+				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 224.79 135.89 0)
 		(unit 1)
@@ -14588,6 +14906,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:Jumper_2_Small_Bridged")
+		(at 184.15 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78d35409-fed3-4f4a-8076-9bd31817bff4")
+		(property "Reference" "JP4"
+			(at 181.356 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Small_Bridged"
+			(at 181.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 184.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, small symbol, bridged"
+			(at 184.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 184.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 184.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "866472b1-226c-4ca4-9b5f-305f99283779")
+		)
+		(pin "1"
+			(uuid "3af6a5b2-c0b5-4a7f-90ea-bde10903aa55")
+		)
+		(instances
+			(project "dap2"
+				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 90.17 57.15 0)
 		(unit 1)
@@ -14829,7 +15249,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15839"
+		(property "LCSC#" "C52923"
 			(at 102.87 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -15628,7 +16048,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C43123934"
+		(property "LCSC#" "C55585347"
 			(at 102.87 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -15726,6 +16146,83 @@
 			(project "dap2"
 				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V35")
+		(at 184.15 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e16a122-c89e-4817-bfe0-d8d2c63599c4")
+		(property "Reference" "#PWR05"
+			(at 184.15 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 184.15 40.894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V35\""
+			(at 184.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76cc0165-6e91-4887-89c1-2614e16dcf7a")
+		)
+		(instances
+			(project "dap2"
+				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -16212,7 +16709,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C43123934"
+		(property "LCSC#" "C55585347"
 			(at 289.56 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16240,7 +16737,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V35")
-		(at 184.15 127 0)
+		(at 184.15 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16250,7 +16747,7 @@
 		(dnp no)
 		(uuid "a55f6d09-5c06-4465-9e91-e29b71029a49")
 		(property "Reference" "#PWR017"
-			(at 184.15 130.81 0)
+			(at 184.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16261,7 +16758,7 @@
 			)
 		)
 		(property "Value" "+1V35"
-			(at 184.15 123.444 0)
+			(at 184.15 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16271,7 +16768,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 127 0)
+			(at 184.15 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16282,7 +16779,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 127 0)
+			(at 184.15 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16293,7 +16790,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V35\""
-			(at 184.15 127 0)
+			(at 184.15 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17807,83 +18304,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+1V35")
-		(at 184.15 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d0e52522-2b80-4502-9e88-a0ff266103fb")
-		(property "Reference" "#PWR05"
-			(at 184.15 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 184.15 48.514 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V35\""
-			(at 184.15 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c0dc0f3-fd82-4c08-9bb3-bbca4e0b6bd4")
-		)
-		(instances
-			(project "dap2"
-				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 119.38 217.17 0)
 		(unit 1)
@@ -19282,6 +19702,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:Jumper_2_Small_Bridged")
+		(at 322.58 43.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e472d76f-fba6-4c2b-8cee-8137ef75d072")
+		(property "Reference" "JP6"
+			(at 325.12 43.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Small_Bridged"
+			(at 320.04 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 322.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, small symbol, bridged"
+			(at 322.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 322.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 322.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "073e399d-72c4-4852-b81e-d8f949082146")
+		)
+		(pin "1"
+			(uuid "41c27be0-d6c3-4d2b-8f46-1e3d68f4ca95")
+		)
+		(instances
+			(project "dap2"
+				(path "/7820e9b2-bde9-4dbb-b269-73afd6b1214e"
+					(reference "JP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 124.46 238.76 0)
 		(unit 1)
@@ -20247,7 +20769,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C43123934"
+		(property "LCSC#" "C55585347"
 			(at 102.87 50.8 0)
 			(hide yes)
 			(show_name no)

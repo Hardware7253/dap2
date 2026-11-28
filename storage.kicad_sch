@@ -12623,10 +12623,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8f3c1679-4348-46d6-a74b-5daf19523694")
 		(property "Reference" "U12"
-			(at 217.17 101.5999 0)
+			(at 216.662 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12636,8 +12635,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TM3F4GUAI"
-			(at 217.17 104.1399 0)
+		(property "Value" "FLSD04GHTLT"
+			(at 216.662 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12680,7 +12679,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C55072339"
+		(property "LCSC#" "C56204102"
 			(at 208.28 102.87 0)
 			(hide yes)
 			(show_name no)

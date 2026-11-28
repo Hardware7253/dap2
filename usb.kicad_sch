@@ -11778,7 +11778,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15839"
+		(property "LCSC#" "C52923"
 			(at 222.25 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12241,7 +12241,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15839"
+		(property "LCSC#" "C52923"
 			(at 190.5 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -12521,7 +12521,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "900k"
+		(property "Value" "909k"
 			(at 146.05 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12680,6 +12680,17 @@
 			)
 		)
 		(property "LCSC part" "C47119922"
+			(at 200.66 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C47119922"
 			(at 200.66 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -14371,7 +14382,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C15839"
+		(property "LCSC#" "C52923"
 			(at 227.33 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -15381,6 +15392,17 @@
 			)
 		)
 		(property "LCSC part" "C25905"
+			(at 200.66 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25905"
 			(at 200.66 71.12 0)
 			(hide yes)
 			(show_name no)

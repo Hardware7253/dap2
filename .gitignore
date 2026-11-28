@@ -4,4 +4,5 @@ fp-info-cache
 *.bak
 *.lck
 .history
+*autosave*
 gerbers

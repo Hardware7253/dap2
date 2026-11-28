@@ -17369,7 +17369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 176.53 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -21445,7 +21445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 176.53 49.53 0)
 			(hide yes)
 			(show_name no)
