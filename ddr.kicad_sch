@@ -12813,7 +12813,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_BGA:Micron_FBGA-96_7.5x13.5mm_Layout9x16_P0.8mm"
+		(property "Footprint" "custom:FBGA-96_7.5x13mm_Layout9x16_P0.8mm"
 			(at 231.14 167.894 0)
 			(hide yes)
 			(show_name no)
