@@ -74,6 +74,11 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.203,
+          "via_gap": 0.119,
+          "width": 0.119
         }
       ],
       "drc_exclusions": [],
@@ -215,6 +220,7 @@
       "track_widths": [
         0.0,
         0.15,
+        0.2,
         0.3
       ],
       "tuning_pattern_settings": {
@@ -545,7 +551,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "/DDR/DRAM_DATA05"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
