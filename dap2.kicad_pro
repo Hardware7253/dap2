@@ -544,6 +544,31 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.1,
+        "diff_pair_gap": 0.203,
+        "diff_pair_width": 0.119,
+        "line_style": 0,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
+        "name": "DDR3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.35,
+        "via_drill": 0.2
+      },
+      {
+        "diff_pair_gap": 0.203,
+        "diff_pair_width": 0.119,
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -553,8 +578,16 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": "/DDR/DRAM_DATA05"
+        "netclass": "DDR3",
+        "pattern": "/DDR/DRAM*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "*D+"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "*D-"
       }
     ]
   },

@@ -300,6 +300,147 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Memory_RAM:MT41K256M16LY"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9170,6 +9311,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 147.32) (xy 215.9 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2282e881-97fe-46ee-89b5-677b09f3609f")
+	)
+	(wire
+		(pts
 			(xy 246.38 81.28) (xy 264.16 81.28)
 		)
 		(stroke
@@ -9317,6 +9468,16 @@
 			(type default)
 		)
 		(uuid "361b79f0-b2aa-4f1e-b8dd-8f509d1b5715")
+	)
+	(wire
+		(pts
+			(xy 196.85 152.4) (xy 196.85 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b008add-40be-4008-b2a5-8ef51a48bef3")
 	)
 	(wire
 		(pts
@@ -9497,16 +9658,6 @@
 			(type default)
 		)
 		(uuid "4e41cb20-e25a-4738-a246-7d955372e417")
-	)
-	(wire
-		(pts
-			(xy 198.12 147.32) (xy 215.9 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f2a0162-8e62-4e7e-b84b-250d88f3e11b")
 	)
 	(wire
 		(pts
@@ -9880,6 +10031,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 149.86) (xy 215.9 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "740cbc22-58a8-4bf5-989e-2b20b3ea3b34")
+	)
+	(wire
+		(pts
 			(xy 246.38 134.62) (xy 264.16 134.62)
 		)
 		(stroke
@@ -10150,16 +10311,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 149.86) (xy 215.9 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ca41f50-9999-4a20-ba08-d676347c3ba7")
-	)
-	(wire
-		(pts
 			(xy 233.68 162.56) (xy 233.68 160.02)
 		)
 		(stroke
@@ -10260,6 +10411,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 144.78) (xy 190.5 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9888be92-86bf-4470-8cee-305656ef81e1")
+	)
+	(wire
+		(pts
 			(xy 59.69 107.95) (xy 77.47 107.95)
 		)
 		(stroke
@@ -10267,6 +10428,16 @@
 			(type default)
 		)
 		(uuid "989dd455-7d02-4c27-a4e3-c2f44b0a62aa")
+	)
+	(wire
+		(pts
+			(xy 190.5 151.13) (xy 190.5 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a8638e-d262-436b-9963-189d5501a44f")
 	)
 	(wire
 		(pts
@@ -10357,6 +10528,16 @@
 			(type default)
 		)
 		(uuid "a2ecae79-8d73-4267-aee3-f7bfea24739e")
+	)
+	(wire
+		(pts
+			(xy 190.5 144.78) (xy 190.5 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a42db3fb-fdc8-45f6-aa50-c417fe4fddc7")
 	)
 	(wire
 		(pts
@@ -10637,6 +10818,26 @@
 			(type default)
 		)
 		(uuid "b7eaf389-e7fa-4f41-b9d1-d472d38aafab")
+	)
+	(wire
+		(pts
+			(xy 196.85 147.32) (xy 196.85 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7fbc3f5-300d-4a7a-b53d-80aaafe2ba86")
+	)
+	(wire
+		(pts
+			(xy 190.5 152.4) (xy 196.85 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc995d43-1b6e-4e35-b90c-13f5a5c7ccf1")
 	)
 	(wire
 		(pts
@@ -11318,7 +11519,7 @@
 		)
 		(uuid "069f69d2-f00c-4ff0-875b-0f475bf83ba4")
 	)
-	(label "~{DRAM_RAS}"
+	(label "DRAM_~{RAS}"
 		(at 59.69 153.67 0)
 		(effects
 			(font
@@ -11358,6 +11559,16 @@
 		)
 		(uuid "0e22a392-e4bf-4f86-ab1b-6b0e43991fd2")
 	)
+	(label "DRAM_CLK+"
+		(at 212.09 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fadc361-61fe-4a5e-83fd-b9dba717f947")
+	)
 	(label "DRAM_SDQS0+"
 		(at 264.16 116.84 180)
 		(effects
@@ -11369,17 +11580,7 @@
 		)
 		(uuid "0fd84a00-851d-46c6-b573-5301c58285d5")
 	)
-	(label "~{DRAM_CAS}"
-		(at 198.12 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1383e46c-be57-443e-acd6-1865fd1a8e70")
-	)
-	(label "~{DRAM_WE}"
+	(label "DRAM_~{WE}"
 		(at 59.69 156.21 0)
 		(effects
 			(font
@@ -11602,7 +11803,7 @@
 		)
 		(uuid "3ca4b720-4320-4485-b1a9-c91334270617")
 	)
-	(label "~{DRAM_CS0}"
+	(label "DRAM_~{CS0}"
 		(at 59.69 140.97 0)
 		(effects
 			(font
@@ -11612,7 +11813,7 @@
 		)
 		(uuid "3e21212e-02f2-403f-b62b-9d01e7c9ae25")
 	)
-	(label "DRAM_ZQPAD"
+	(label "ZQPAD"
 		(at 59.69 179.07 0)
 		(effects
 			(font
@@ -11663,6 +11864,26 @@
 			(justify right bottom)
 		)
 		(uuid "47e27118-b8f3-490e-a2d5-2d5fea05ee6c")
+	)
+	(label "DRAM_~{RAS}"
+		(at 198.12 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a9e4430-e955-4969-9a33-70c4725a7c9b")
+	)
+	(label "DRAM_CLK-"
+		(at 212.09 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d95d001-9af4-4039-afe4-42097ec34595")
 	)
 	(label "DRAM_ADDR10"
 		(at 62.23 107.95 0)
@@ -11794,6 +12015,16 @@
 			(justify left bottom)
 		)
 		(uuid "6e96b031-460e-48fc-85e3-4f8f02b40d62")
+	)
+	(label "DRAM_~{WE}"
+		(at 198.12 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ef14efa-2c7a-46c8-86fe-ffee3ae7cd14")
 	)
 	(label "DRAM_DQM1"
 		(at 264.16 134.62 180)
@@ -11957,7 +12188,7 @@
 		)
 		(uuid "8b84daa8-2d6d-4ea5-a7f6-2b560f76d8f7")
 	)
-	(label "DRAM_VREF"
+	(label "VREF"
 		(at 273.05 149.86 180)
 		(effects
 			(font
@@ -11976,6 +12207,16 @@
 			(justify left bottom)
 		)
 		(uuid "8fb15be2-6a26-4d7b-b8b4-78eed8ceb029")
+	)
+	(label "DRAM_~{CAS}"
+		(at 198.12 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91043589-8074-4bac-a812-171ab89430f4")
 	)
 	(label "DRAM_ADDR08"
 		(at 62.23 102.87 0)
@@ -12047,7 +12288,17 @@
 		)
 		(uuid "a476fd97-1021-4d7c-a16d-b9ad3661b90b")
 	)
-	(label "DRAM_VREF"
+	(label "DRAM_~{CS0}"
+		(at 198.12 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6313147-6f64-4f3f-8d51-694422ffa1cf")
+	)
+	(label "VREF"
 		(at 148.59 172.72 180)
 		(effects
 			(font
@@ -12098,7 +12349,7 @@
 		)
 		(uuid "b1c12ff5-6fa2-46d6-96cb-2320c9faee5b")
 	)
-	(label "DRAM_VREF"
+	(label "VREF"
 		(at 125.73 231.14 180)
 		(effects
 			(font
@@ -12148,7 +12399,7 @@
 		)
 		(uuid "bbc35e8c-5ea5-48a9-b742-d49ac7f51d17")
 	)
-	(label "~{DRAM_CAS}"
+	(label "DRAM_~{CAS}"
 		(at 59.69 151.13 0)
 		(effects
 			(font
@@ -12198,16 +12449,6 @@
 		)
 		(uuid "c110b9af-d4e2-47e3-894a-c84708eb1f09")
 	)
-	(label "~{DRAM_RAS}"
-		(at 198.12 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c433993b-4bf6-48a6-8b83-cf3b31d2b506")
-	)
 	(label "DRAM_DATA01"
 		(at 248.92 73.66 0)
 		(effects
@@ -12228,16 +12469,6 @@
 		)
 		(uuid "cc2aa5db-9249-468a-8ea5-bab070f889c4")
 	)
-	(label "DRAM_CLK"
-		(at 212.09 217.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cdbb1207-676a-4823-b175-67926f1afbd9")
-	)
 	(label "DRAM_SDQS0-"
 		(at 264.16 119.38 180)
 		(effects
@@ -12248,26 +12479,6 @@
 			(justify right bottom)
 		)
 		(uuid "cfa41e4f-c521-437d-bbe4-a6d8275141c4")
-	)
-	(label "~{DRAM_WE}"
-		(at 198.12 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d198ba4d-1d61-41fb-b2c3-287f42b6d79f")
-	)
-	(label "~{DRAM_CS0}"
-		(at 198.12 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d2cb6808-9b1e-4a15-88d5-203b907672aa")
 	)
 	(label "DRAM_SDQS1-"
 		(at 264.16 127 180)
@@ -12339,16 +12550,6 @@
 			(justify left bottom)
 		)
 		(uuid "eb2a8569-99ed-4435-a822-5c9a679415d6")
-	)
-	(label "~{DRAM_CLK}"
-		(at 212.09 242.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ebbafb17-a7a2-498d-8c2b-c5833a36ef05")
 	)
 	(label "DRAM_ADDR08"
 		(at 200.66 91.44 0)
@@ -12482,6 +12683,87 @@
 			(project "dap2"
 				(path "/f919a794-fbb1-4ad7-857b-185ddad70a03"
 					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 190.5 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07c8eb2d-ea38-476a-8f76-e0c8d5f74ca4")
+		(property "Reference" "R1"
+			(at 191.77 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 191.77 149.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 190.5 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 190.5 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aa47530c-1bdf-42b2-86c4-ea7de792d405")
+		)
+		(pin "1"
+			(uuid "8933cbec-860b-4e7e-bda0-e5a078f4ed6e")
+		)
+		(instances
+			(project "dap2"
+				(path "/f919a794-fbb1-4ad7-857b-185ddad70a03"
+					(reference "R1")
 					(unit 1)
 				)
 			)
