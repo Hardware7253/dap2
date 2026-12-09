@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
-          "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "pad_connection": 2,
+          "remove_islands": 1,
+          "thermal_relief_gap": 0.25,
+          "thermal_relief_spoke_width": 0.25
         }
       },
       "diff_pair_dimensions": [
@@ -655,11 +655,9 @@
         "DDR3_CTRL"
       ],
       "/DDR/DRAM_CLK+": [
-        "DDR3_CTRL",
         "DDR3_DP"
       ],
       "/DDR/DRAM_CLK-": [
-        "DDR3_CTRL",
         "DDR3_DP"
       ],
       "/DDR/DRAM_DATA": [
@@ -714,18 +712,12 @@
         "DDR3_DATA"
       ],
       "/DDR/DRAM_DQM0": [
-        "DDR3_CTRL",
-        "DDR3_DP"
+        "DDR3_CTRL"
       ],
       "/DDR/DRAM_DQM1": [
-        "DDR3_CTRL",
-        "DDR3_DP"
+        "DDR3_CTRL"
       ],
       "/DDR/DRAM_ODT0": [
-        "DDR3_CTRL",
-        "DDR3_DP"
-      ],
-      "/DDR/DRAM_RESET": [
         "DDR3_CTRL"
       ],
       "/DDR/DRAM_SDBA0": [
@@ -744,19 +736,15 @@
         "DDR3_CTRL"
       ],
       "/DDR/DRAM_SDQS0+": [
-        "DDR3_CTRL",
         "DDR3_DP"
       ],
       "/DDR/DRAM_SDQS0-": [
-        "DDR3_CTRL",
         "DDR3_DP"
       ],
       "/DDR/DRAM_SDQS1+": [
-        "DDR3_CTRL",
         "DDR3_DP"
       ],
       "/DDR/DRAM_SDQS1-": [
-        "DDR3_CTRL",
         "DDR3_DP"
       ],
       "/DDR/DRAM_~{CAS}": [
@@ -787,8 +775,7 @@
         "DDR3_CTRL"
       ],
       "unconnected-(U4DDR-DRAM_ODT1-PadF1)": [
-        "DDR3_CTRL",
-        "DDR3_DP"
+        "DDR3_CTRL"
       ],
       "unconnected-(U4DDR-~{DRAM_CS1}-PadH5)": [
         "DDR3_CTRL"
