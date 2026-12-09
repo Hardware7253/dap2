@@ -549,15 +549,45 @@
         "clearance": 0.1,
         "diff_pair_gap": 0.203,
         "diff_pair_width": 0.119,
-        "line_style": 0,
         "microvia_diameter": 0.35,
         "microvia_drill": 0.2,
-        "name": "DDR3",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "name": "DDR3_CTRL",
+        "pcb_color": "rgb(255, 73, 184)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
-        "tuning_profile": "",
+        "tuning_profile": "DDR3_SE",
+        "via_diameter": 0.35,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.1,
+        "diff_pair_gap": 0.203,
+        "diff_pair_width": 0.119,
+        "line_style": 0,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
+        "name": "DDR3_DATA",
+        "pcb_color": "rgb(255, 165, 32)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "DDR3_SE",
+        "via_diameter": 0.35,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.1,
+        "diff_pair_gap": 0.203,
+        "diff_pair_width": 0.119,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
+        "name": "DDR3_DP",
+        "pcb_color": "rgb(32, 255, 99)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "DDR3_DP",
         "via_diameter": 0.35,
         "via_drill": 0.2
       },
@@ -566,7 +596,7 @@
         "diff_pair_width": 0.119,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -575,21 +605,196 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
-    "netclass_patterns": [
-      {
-        "netclass": "DDR3",
-        "pattern": "/DDR/DRAM*"
-      },
-      {
-        "netclass": "USB",
-        "pattern": "*D+"
-      },
-      {
-        "netclass": "USB",
-        "pattern": "*D-"
-      }
-    ]
+    "netclass_assignments": {
+      "/DDR/DRAM_ADDR": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR00": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR01": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR02": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR03": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR04": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR05": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR06": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR07": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR08": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR09": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR10": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR11": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR12": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR13": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_ADDR14": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_CLK+": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_CLK-": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_DATA": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA00": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA01": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA02": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA03": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA04": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA05": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA06": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA07": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA08": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA09": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA10": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA11": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA12": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA13": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA14": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DATA15": [
+        "DDR3_DATA"
+      ],
+      "/DDR/DRAM_DQM0": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_DQM1": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_ODT0": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_RESET": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_SDBA0": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_SDBA1": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_SDBA2": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_SDCKE0": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_SDCKE1": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_SDQS0+": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_SDQS0-": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_SDQS1+": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_SDQS1-": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "/DDR/DRAM_~{CAS}": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_~{CS0}": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_~{RAS}": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_~{WE}": [
+        "DDR3_CTRL"
+      ],
+      "/USB/D+": [
+        "USB"
+      ],
+      "/USB/D-": [
+        "USB"
+      ],
+      "/USB/D0+": [
+        "USB"
+      ],
+      "/USB/D0_": [
+        "USB"
+      ],
+      "unconnected-(U4DDR-DRAM_ADDR15-PadK5)": [
+        "DDR3_CTRL"
+      ],
+      "unconnected-(U4DDR-DRAM_ODT1-PadF1)": [
+        "DDR3_CTRL",
+        "DDR3_DP"
+      ],
+      "unconnected-(U4DDR-~{DRAM_CS1}-PadH5)": [
+        "DDR3_CTRL"
+      ]
+    },
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
@@ -854,6 +1059,59 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5717700,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 150000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 5717700,
+            "diff_pair_gap": 0,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "width": 150000
+          }
+        ],
+        "profile_name": "DDR3_SE",
+        "target_impedance": 50.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 6000000
+      },
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5934800,
+            "diff_pair_gap": 203000,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 119000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 5934800,
+            "diff_pair_gap": 203000,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "width": 119000
+          }
+        ],
+        "profile_name": "DDR3_DP",
+        "target_impedance": 100.0,
+        "type": 1,
+        "via_overrides": [],
+        "via_prop_delay": 6000000
+      }
+    ]
   }
 }

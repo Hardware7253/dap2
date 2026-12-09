@@ -9677,7 +9677,7 @@
 		(uuid "92e0ea0a-26ab-4de9-b418-767a05f3ba0c")
 	)
 	(label "D0_"
-		(at 110.49 148.59 0)
+		(at 114.3 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9708,7 +9708,7 @@
 		(uuid "bcc23920-e390-4a73-8f0d-90bdc285d0fc")
 	)
 	(label "D0+"
-		(at 110.49 151.13 0)
+		(at 114.3 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9891,6 +9891,114 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 139.7 146.05) (xy 139.7 152.4) (xy 133.35 152.4) (xy 133.35 146.05)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "1505910b-1466-484f-bd93-c9bf4c8e016e")
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 119.38 146.05) (xy 119.38 152.4) (xy 113.03 152.4) (xy 113.03 146.05)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "d9f63520-de4d-4bc6-aa5e-ce19256e4084")
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 119.38 146.05 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "513d841c-aa4f-473d-9136-ce962a707ae3")
+		(property "Netclass" "USB"
+			(at 120.0785 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -43.18 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 133.35 146.05 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "561a99ef-2041-40e5-8549-b745b232230a")
+		(property "Netclass" "USB"
+			(at 134.0485 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -29.21 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
 			)
 		)
 	)
