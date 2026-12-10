@@ -553,7 +553,7 @@
         "microvia_drill": 0.2,
         "name": "DDR3_CTRL",
         "pcb_color": "rgb(255, 73, 184)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "DDR3_SE",
@@ -562,14 +562,25 @@
       },
       {
         "clearance": 0.1,
-        "diff_pair_gap": 0.203,
-        "diff_pair_width": 0.119,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
+        "name": "DDR3_DATA_H",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "DDR3_SE",
+        "via_diameter": 0.35,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.1,
         "line_style": 0,
         "microvia_diameter": 0.35,
         "microvia_drill": 0.2,
-        "name": "DDR3_DATA",
+        "name": "DDR3_DATA_L",
         "pcb_color": "rgb(255, 165, 32)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "DDR3_SE",
@@ -584,7 +595,7 @@
         "microvia_drill": 0.2,
         "name": "DDR3_DP",
         "pcb_color": "rgb(32, 255, 99)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "DDR3_DP",
@@ -596,7 +607,7 @@
         "diff_pair_width": 0.119,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -661,55 +672,56 @@
         "DDR3_DP"
       ],
       "/DDR/DRAM_DATA": [
-        "DDR3_DATA"
+        "DDR3_DATA_H",
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA00": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA01": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA02": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA03": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA04": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA05": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA06": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA07": [
-        "DDR3_DATA"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA08": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA09": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA10": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA11": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA12": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA13": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA14": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA15": [
-        "DDR3_DATA"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DQM0": [
         "DDR3_CTRL"
@@ -718,6 +730,9 @@
         "DDR3_CTRL"
       ],
       "/DDR/DRAM_ODT0": [
+        "DDR3_CTRL"
+      ],
+      "/DDR/DRAM_RESET": [
         "DDR3_CTRL"
       ],
       "/DDR/DRAM_SDBA0": [
