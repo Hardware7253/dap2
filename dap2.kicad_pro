@@ -682,45 +682,9 @@
         "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA02": [
-        "DDR3_DATA_L"
+        "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DATA03": [
-        "DDR3_DATA_L"
-      ],
-      "/DDR/DRAM_DATA04": [
-        "DDR3_DATA_L"
-      ],
-      "/DDR/DRAM_DATA05": [
-        "DDR3_DATA_L"
-      ],
-      "/DDR/DRAM_DATA06": [
-        "DDR3_DATA_L"
-      ],
-      "/DDR/DRAM_DATA07": [
-        "DDR3_DATA_L"
-      ],
-      "/DDR/DRAM_DATA08": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA09": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA10": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA11": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA12": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA13": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA14": [
-        "DDR3_DATA_H"
-      ],
-      "/DDR/DRAM_DATA15": [
         "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DQM0": [
