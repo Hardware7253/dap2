@@ -13436,7 +13436,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 102.87 123.19) (xy 146.05 123.19) (xy 146.05 134.62) (xy 102.87 134.62)
+				(xy 102.87 123.19) (xy 146.05 123.19) (xy 146.05 128.905) (xy 102.87 128.905)
 			)
 			(stroke
 				(width 0)
@@ -13446,6 +13446,25 @@
 				(type none)
 			)
 			(uuid "544a48e4-12d9-4de9-a332-3534a07d0b8b")
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 102.87 129.54) (xy 146.05 129.54) (xy 146.05 134.62) (xy 102.87 134.62)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "6715cb6c-bdac-46e5-8891-7445d63fbee2")
 		)
 	)
 	(rule_area
@@ -13493,7 +13512,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 102.87 137.16) (xy 146.05 137.16) (xy 146.05 161.29) (xy 102.87 161.29)
+				(xy 102.87 144.78) (xy 146.05 144.78) (xy 146.05 161.29) (xy 102.87 161.29)
 			)
 			(stroke
 				(width 0)
@@ -13595,7 +13614,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 146.05 139.7 270)
+		(at 146.05 147.32 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13604,7 +13623,7 @@
 		)
 		(uuid "077afdd4-c633-455c-9f67-1226e5e1ea48")
 		(property "Netclass" "DDR3_CTRL"
-			(at 149.606 139.7 0)
+			(at 149.606 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13615,7 +13634,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at 1.27 64.77 0)
+			(at 1.27 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13697,6 +13716,74 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
+		(at 59.69 162.56 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94f06a2f-bac8-4db0-977c-9ae3c3156b6c")
+		(property "Netclass" "DDR3_CTRL"
+			(at 45.466 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -85.09 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 146.05 132.08 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "975f4279-9ed6-4f64-a678-f76413f6d822")
+		(property "Netclass" "DDR3_DATA_H"
+			(at 149.606 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 1.27 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
 		(at 41.91 78.74 0)
 		(fields_autoplaced yes)
 		(effects
@@ -13732,6 +13819,40 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
+		(at 146.05 123.19 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f6a0916-4e1c-44a3-a2ba-c25a97202f42")
+		(property "Netclass" "DDR3_DP"
+			(at 149.606 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 1.27 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
 		(at 163.83 77.47 270)
 		(effects
 			(font
@@ -13753,6 +13874,108 @@
 		)
 		(property "Component Class" ""
 			(at 19.05 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 146.05 125.73 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d32d0cc3-e636-497a-8400-738830ed1f47")
+		(property "Netclass" "DDR3_DATA_L"
+			(at 149.606 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 1.27 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 143.51 142.24 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d83eb55d-d86d-4549-8dd3-e266e06d7fcf")
+		(property "Netclass" "DDR3_DATA_H"
+			(at 147.066 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -1.27 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 143.51 139.7 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f69245fc-7ef2-497a-b03d-777bc5bec194")
+		(property "Netclass" "DDR3_DATA_L"
+			(at 147.066 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -1.27 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
