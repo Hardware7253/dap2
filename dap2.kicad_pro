@@ -566,7 +566,7 @@
         "microvia_drill": 0.2,
         "name": "DDR3_DATA_H",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "DDR3_SE",
@@ -595,7 +595,7 @@
         "microvia_drill": 0.2,
         "name": "DDR3_DP",
         "pcb_color": "rgb(32, 255, 99)",
-        "priority": 1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "DDR3_DP",
@@ -684,9 +684,45 @@
         "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA02": [
-        "DDR3_DATA_H"
+        "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DATA03": [
+        "DDR3_DATA_L"
+      ],
+      "/DDR/DRAM_DATA04": [
+        "DDR3_DATA_L"
+      ],
+      "/DDR/DRAM_DATA05": [
+        "DDR3_DATA_L"
+      ],
+      "/DDR/DRAM_DATA06": [
+        "DDR3_DATA_L"
+      ],
+      "/DDR/DRAM_DATA07": [
+        "DDR3_DATA_L"
+      ],
+      "/DDR/DRAM_DATA08": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA09": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA10": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA11": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA12": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA13": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA14": [
+        "DDR3_DATA_H"
+      ],
+      "/DDR/DRAM_DATA15": [
         "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DQM0": [
