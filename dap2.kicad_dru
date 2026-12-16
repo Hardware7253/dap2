@@ -9,11 +9,11 @@
 )
 (rule ddr3_data_l
 	(condition "A.hasNetclass('DDR3_DATA_L')")
-	(constraint length (min 170ps) (opt 172ps) (max 175ps))
+	(constraint length (min 125ps) (opt 130ps) (max 135ps))
 )
 
 (rule ddr3_data_h
 	(condition "A.hasNetclass('DDR3_DATA_H')")
-	(constraint length (min 195ps) (opt 198ps) (max 200ps))
+	(constraint length (min 137ps) (opt 142ps) (max 147ps))
 )
 

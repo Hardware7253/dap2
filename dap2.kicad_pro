@@ -726,11 +726,9 @@
         "DDR3_DATA_H"
       ],
       "/DDR/DRAM_DQM0": [
-        "DDR3_CTRL",
         "DDR3_DATA_L"
       ],
       "/DDR/DRAM_DQM1": [
-        "DDR3_CTRL",
         "DDR3_DATA_H"
       ],
       "/DDR/DRAM_ODT0": [
@@ -764,12 +762,10 @@
       ],
       "/DDR/DRAM_SDQS1+": [
         "DDR3_DATA_H",
-        "DDR3_DATA_L",
         "DDR3_DP"
       ],
       "/DDR/DRAM_SDQS1-": [
         "DDR3_DATA_H",
-        "DDR3_DATA_L",
         "DDR3_DP"
       ],
       "/DDR/DRAM_~{CAS}": [
