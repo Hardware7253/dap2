@@ -8497,6 +8497,12 @@
 		(uuid "f6f6b450-f0e0-48c1-8013-069404f4c2ec")
 	)
 	(junction
+		(at 335.28 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7beeaab-3c12-4a17-b6be-81acbefadf0f")
+	)
+	(junction
 		(at 248.92 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9120,6 +9126,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 53.34) (xy 347.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "020a0186-278a-4470-af88-9d452314409c")
+	)
+	(wire
+		(pts
 			(xy 260.35 204.47) (xy 278.13 204.47)
 		)
 		(stroke
@@ -9477,6 +9493,16 @@
 			(type default)
 		)
 		(uuid "2d4bcb87-ea12-49af-a8ec-79a840fa60d1")
+	)
+	(wire
+		(pts
+			(xy 335.28 43.18) (xy 347.98 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30fe421c-ae53-41fb-9e9e-5c3be98d1cd8")
 	)
 	(wire
 		(pts
@@ -11937,6 +11963,16 @@
 			(type default)
 		)
 		(uuid "f9c7e950-2329-4fb2-94c8-a67c31149ed5")
+	)
+	(wire
+		(pts
+			(xy 347.98 43.18) (xy 347.98 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa60fa5e-ae54-47e8-9e25-2894c585a4f2")
 	)
 	(wire
 		(pts
@@ -14689,6 +14725,121 @@
 			(project "dap2"
 				(path "/f919a794-fbb1-4ad7-857b-185ddad70a03"
 					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 347.98 49.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1191f775-68c3-41eb-b97e-57fff2c18bd4")
+		(property "Reference" "C125"
+			(at 345.186 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 345.186 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 347.0148 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 347.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 347.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 347.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C5142574"
+			(at 347.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d3f3f0d5-8954-4929-8a9b-e10fc033744b")
+		)
+		(pin "1"
+			(uuid "76f2fbae-1992-428b-a892-f080a6357cf2")
+		)
+		(instances
+			(project "dap2"
+				(path "/f919a794-fbb1-4ad7-857b-185ddad70a03"
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -20017,6 +20168,84 @@
 			(project "dap2"
 				(path "/f919a794-fbb1-4ad7-857b-185ddad70a03"
 					(reference "#PWR0232")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 347.98 55.88 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afbd4b92-e131-4d45-af89-f532a2d370fb")
+		(property "Reference" "#PWR0239"
+			(at 347.98 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 347.98 59.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 347.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 347.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b365ff04-7908-4a58-b236-acd8dd651a51")
+		)
+		(instances
+			(project "dap2"
+				(path "/f919a794-fbb1-4ad7-857b-185ddad70a03"
+					(reference "#PWR0239")
 					(unit 1)
 				)
 			)
