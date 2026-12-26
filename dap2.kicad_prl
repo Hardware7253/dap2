@@ -52,7 +52,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffff5f",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -98,11 +98,11 @@
       186,
       171,
       120,
-      77,
+      84,
       120,
       120,
       120,
-      81,
+      88,
       120,
       120,
       120,
@@ -112,7 +112,7 @@
     "expanded_rows": [],
     "filter_by_net_name": true,
     "filter_by_netclass": true,
-    "filter_text": "ddr3_data_l",
+    "filter_text": "ddr3_ctrl",
     "group_by_constraint": false,
     "group_by_netclass": false,
     "show_time_domain_details": true,

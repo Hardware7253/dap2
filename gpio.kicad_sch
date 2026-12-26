@@ -12584,6 +12584,15 @@
 		(color 0 0 0 0)
 		(uuid "dd3b895a-4863-43f6-8d86-e53678fb7f58")
 	)
+	(bus_entry
+		(at 231.14 38.1)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cb36e50-cb58-4a24-8734-20cc3481fec8")
+	)
 	(wire
 		(pts
 			(xy 152.4 33.02) (xy 170.18 33.02)
