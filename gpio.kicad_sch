@@ -12584,15 +12584,6 @@
 		(color 0 0 0 0)
 		(uuid "dd3b895a-4863-43f6-8d86-e53678fb7f58")
 	)
-	(bus_entry
-		(at 231.14 38.1)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cb36e50-cb58-4a24-8734-20cc3481fec8")
-	)
 	(wire
 		(pts
 			(xy 152.4 33.02) (xy 170.18 33.02)
@@ -13439,6 +13430,30 @@
 			)
 		)
 	)
+	(global_label "LCD_~{CS}"
+		(shape output)
+		(at 143.51 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "375e91cf-d3ee-48b3-8f6d-4b1b3baffde9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.5096 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ESP_HANDSHAKE"
 		(shape output)
 		(at 227.33 77.47 0)
@@ -13847,6 +13862,30 @@
 			)
 		)
 	)
+	(global_label "LCD_MOSI"
+		(shape output)
+		(at 143.51 104.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8bff8ecc-6ff7-4f68-af5a-a10dca7c6cf1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 131.3929 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ESP_EN"
 		(shape input)
 		(at 95.25 52.07 0)
@@ -13991,6 +14030,30 @@
 			)
 		)
 	)
+	(global_label "LCD_SCK"
+		(shape output)
+		(at 143.51 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b08e8c6f-f684-4012-b473-1600335ae297")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.2396 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "AUDIO_EN"
 		(shape input)
 		(at 95.25 83.82 0)
@@ -14060,6 +14123,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LCD_MISO"
+		(shape input)
+		(at 143.51 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1b13e2b-205e-4d67-82f6-608261e97a10")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 131.3929 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
