@@ -221,7 +221,8 @@
         0.0,
         0.15,
         0.2,
-        0.3
+        0.3,
+        0.5
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -261,6 +262,10 @@
         {
           "diameter": 0.5,
           "drill": 0.3
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.5
         }
       ],
       "zones_allow_external_fillets": false
@@ -533,16 +538,16 @@
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.3,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "via_diameter": 0.35,
+        "via_drill": 0.2,
         "wire_width": 6
       },
       {
@@ -553,10 +558,10 @@
         "microvia_drill": 0.2,
         "name": "DDR3_CTRL",
         "pcb_color": "rgb(255, 73, 184)",
-        "priority": 2,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
-        "tuning_profile": "DDR3_SE",
+        "tuning_profile": "SE50",
         "via_diameter": 0.35,
         "via_drill": 0.2
       },
@@ -566,10 +571,10 @@
         "microvia_drill": 0.2,
         "name": "DDR3_DATA_H",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
-        "tuning_profile": "DDR3_SE",
+        "tuning_profile": "SE50",
         "via_diameter": 0.35,
         "via_drill": 0.2
       },
@@ -580,10 +585,10 @@
         "microvia_drill": 0.2,
         "name": "DDR3_DATA_L",
         "pcb_color": "rgb(255, 165, 32)",
-        "priority": 4,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
-        "tuning_profile": "DDR3_SE",
+        "tuning_profile": "SE50",
         "via_diameter": 0.35,
         "via_drill": 0.2
       },
@@ -595,10 +600,36 @@
         "microvia_drill": 0.2,
         "name": "DDR3_DP",
         "pcb_color": "rgb(32, 255, 99)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "DP100",
+        "via_diameter": 0.35,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.1,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
+        "name": "LCD_CTRL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
-        "tuning_profile": "DDR3_DP",
+        "tuning_profile": "SE50",
+        "via_diameter": 0.35,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.1,
+        "microvia_diameter": 0.35,
+        "microvia_drill": 0.2,
+        "name": "LCD_RGB",
+        "pcb_color": "rgb(83, 9, 255)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "SE50",
         "via_diameter": 0.35,
         "via_drill": 0.2
       },
@@ -607,7 +638,7 @@
         "diff_pair_width": 0.119,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -780,6 +811,75 @@
       "/DDR/DRAM_~{WE}": [
         "DDR3_CTRL"
       ],
+      "/UI/LCD_DB0": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB1": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB10": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB11": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB12": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB13": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB14": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB15": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB16": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB17": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB2": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB3": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB4": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB5": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB6": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB7": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB8": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DB9": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DE ": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_DOTCLK ": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_HSYNC": [
+        "LCD_RGB"
+      ],
+      "/UI/LCD_VSYNC": [
+        "LCD_RGB"
+      ],
+      "/UI/~{LCD_RESET}": [
+        "LCD_RGB"
+      ],
       "/USB/D+": [
         "USB"
       ],
@@ -792,6 +892,30 @@
       "/USB/D0_": [
         "USB"
       ],
+      "LCD_MISO": [
+        "LCD_CTRL"
+      ],
+      "LCD_MOSI": [
+        "LCD_CTRL"
+      ],
+      "LCD_SCK": [
+        "LCD_CTRL"
+      ],
+      "LCD_~{CS}": [
+        "LCD_CTRL"
+      ],
+      "Net-(U11-DOTCLK)": [
+        "LCD_RGB"
+      ],
+      "Net-(U11-WRX(SCL))": [
+        "LCD_CTRL"
+      ],
+      "SCL1": [
+        "LCD_CTRL"
+      ],
+      "SDA1": [
+        "LCD_CTRL"
+      ],
       "unconnected-(U4DDR-DRAM_ADDR15-PadK5)": [
         "DDR3_CTRL"
       ],
@@ -800,6 +924,12 @@
       ],
       "unconnected-(U4DDR-~{DRAM_CS1}-PadH5)": [
         "DDR3_CTRL"
+      ],
+      "~{TOUCH_INT}": [
+        "LCD_CTRL"
+      ],
+      "~{TOUCH_RST}": [
+        "LCD_CTRL"
       ]
     },
     "netclass_patterns": []
@@ -1088,7 +1218,7 @@
             "width": 150000
           }
         ],
-        "profile_name": "DDR3_SE",
+        "profile_name": "SE50",
         "target_impedance": 50.0,
         "type": 0,
         "via_overrides": [],
@@ -1114,7 +1244,7 @@
             "width": 119000
           }
         ],
-        "profile_name": "DDR3_DP",
+        "profile_name": "DP100",
         "target_impedance": 100.0,
         "type": 1,
         "via_overrides": [],
